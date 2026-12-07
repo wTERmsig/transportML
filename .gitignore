@@ -1,0 +1,33 @@
+# OS / editors
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# R / RStudio session state
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*_cache/
+*.log
+*.tex
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Generated outputs: rebuild with `taxifare run` (results worth keeping live in reports/)
+assets/term-project-nyc-taxi/artifacts/
+*.npy
+*.joblib
+
+# Capstone data stays local until the licence is checked
+projects/logistics-capstone/data/raw/*
+projects/logistics-capstone/data/processed/*
+!projects/logistics-capstone/data/**/.gitkeep
